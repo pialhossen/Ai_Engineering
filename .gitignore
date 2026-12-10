@@ -1,0 +1,7 @@
+NeonLearn/.env
+TechWithMala/.env
+NeonLearn/__pycache__
+NeonLearn/.venv
+NeonLearn/chroma
+/.venv/
+.env
